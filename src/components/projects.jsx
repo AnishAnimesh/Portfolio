@@ -7,6 +7,15 @@ import ProjectArtwork from "./ProjectArtwork";
 
 const projects = [
   {
+    id: "casevault",
+    category: "FULL-STACK DOCUMENT WORKSPACE",
+    title: "CaseVault",
+    stack: ["React", "TypeScript", "FastAPI", "Supabase", "PostgreSQL", "Tesseract OCR"],
+    desc: "A case and document workspace with private PDF storage and owner, editor, and viewer access. Extract embedded text or use OCR for scanned pages, search saved text, and open the matching source page. Preserve document versions, compare SHA-256 integrity baselines, and review case activity. Deployed on Vercel and Render with database-enforced permissions.",
+    link: "https://github.com/AnishAnimesh/caseVault",
+    demo: "https://casevault-olive.vercel.app/",
+  },
+  {
     id: "civic",
     category: "MOBILE APPLICATION",
     title: "Civic AI",
@@ -188,6 +197,17 @@ function Projects() {
                     ))}
                   </ul>
                   <div className="project-footer">
+                    {project.demo && (
+                      <a
+                        className="text-link project-demo-link"
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Open ${project.title} live demo`}
+                      >
+                        Live demo
+                      </a>
+                    )}
                     <a
                       className="text-link"
                       href={project.link}

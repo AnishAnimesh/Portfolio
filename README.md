@@ -48,7 +48,7 @@ The Experience section has a “View internship certificate” button that opens
 
 ## Project carousel
 
-Five project cards use native horizontal scrolling and CSS scroll snap, without a carousel dependency. Left/right buttons move one card at a time and disable at their boundaries. A polite live counter announces the visible range. The gallery supports touch/trackpad scrolling, arrow keys, Home/End, and normal tab navigation to repository links. It shows three cards on desktop, two on tablets, and one on mobile. Mobile arrows sit below the card to preserve reading width.
+Six project cards use native horizontal scrolling and CSS scroll snap, without a carousel dependency. Left/right buttons move one card at a time and disable at their boundaries. A polite live counter announces the visible range. The gallery supports touch/trackpad scrolling, arrow keys, Home/End, and normal tab navigation to repository links. It shows three cards on desktop, two on tablets, and one on mobile. Mobile arrows sit below the card to preserve reading width.
 
 Validation covered next/previous controls, disabled end states, Home/End keyboard navigation, one-card mobile and two-card tablet layouts, and absence of document overflow. All five cards have GitHub links, including the OCR repository.
 
@@ -75,3 +75,7 @@ Reduced-motion behavior is implemented through both Framer Motion's preference h
 ## Publishing
 
 The source repository is `AnishAnimesh/Portfolio`. Push changes to the production branch linked to the Vercel project to publish. Vercel should use the Vite framework preset, `npm run build`, and the `dist` output directory. The production domain is managed in the Vercel project’s Domains settings.
+
+## CaseVault
+
+CaseVault leads the project gallery with a matching inline SVG illustration, its React/TypeScript/FastAPI/Supabase/PostgreSQL/Tesseract stack, and a description of PDF storage, role-based access, OCR, search, version history, integrity checks, and activity. Separate links open the live demo and source repository. Existing project entries and carousel navigation are preserved.

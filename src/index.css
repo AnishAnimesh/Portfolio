@@ -724,6 +724,10 @@ article[id] {
   width: 100%;
   height: 100%;
 }
+.project-casevault .project-artwork {
+  background: #292638;
+  color: #c7b9f3;
+}
 .project-housing .project-artwork {
   background: #222737;
   color: #bdc6fc;
@@ -790,8 +794,19 @@ article[id] {
   border: 1px solid #ffffff0e;
 }
 .project-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
   padding-top: 11px;
   border-top: 1px solid var(--line);
+}
+
+.project-demo-link {
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #d2f5bf0a;
 }
 
 /* Experience */

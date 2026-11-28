@@ -1,5 +1,21 @@
 // Lightweight, decorative project illustrations. No image requests or chart dependencies.
 function ProjectArtwork({ type }) {
+  if (type === "casevault") {
+    return (
+      <svg viewBox="0 0 360 190" fill="none">
+        <rect x="49" y="28" width="262" height="138" rx="11" fill="#242535" stroke="currentColor" strokeOpacity=".25" />
+        <path d="M49 55H311M101 55V166" stroke="currentColor" strokeOpacity=".15" />
+        <path d="M65 41H82M116 41H187M65 74H84M65 91H84M65 108H79" stroke="currentColor" strokeOpacity=".4" strokeWidth="3" strokeLinecap="round" />
+        <rect x="116" y="70" width="101" height="30" rx="5" fill="currentColor" fillOpacity=".08" />
+        <rect x="116" y="110" width="101" height="30" rx="5" fill="currentColor" fillOpacity=".04" />
+        <path d="M129 79H138V90H129ZM148 81H199M148 89H181M129 119H138V130H129ZM148 121H199M148 129H181" stroke="currentColor" strokeOpacity=".5" strokeWidth="2" />
+        <path d="M263 72L291 82V107C291 128 278 141 263 148C248 141 235 128 235 107V82L263 72Z" fill="#302e49" stroke="currentColor" strokeWidth="1.5" />
+        <rect x="252" y="103" width="22" height="19" rx="4" fill="currentColor" fillOpacity=".16" stroke="currentColor" strokeWidth="1.5" />
+        <path d="M257 103V98C257 90 269 90 269 98V103M263 111V115" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <circle cx="293" cy="41" r="3" fill="currentColor" fillOpacity=".6" />
+      </svg>
+    );
+  }
   if (type === "heatcast") {
     return (
       <svg viewBox="0 0 360 190" fill="none">
